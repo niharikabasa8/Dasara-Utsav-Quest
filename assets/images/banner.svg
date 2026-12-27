@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1b0628"/>
+      <stop offset="55%" stop-color="#4e1345"/>
+      <stop offset="100%" stop-color="#b83b3b"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff8d6"/>
+      <stop offset="45%" stop-color="#ffd54f" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ff8f00" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldText" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff8d6"/>
+      <stop offset="55%" stop-color="#ffd54f"/>
+      <stop offset="100%" stop-color="#ff8f00"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="320" fill="url(#sky)"/>
+  <circle cx="480" cy="145" r="145" fill="url(#moon)"/>
+  <!-- Firework bursts -->
+  <g stroke="#ffd54f" stroke-width="2" stroke-linecap="round" opacity="0.85">
+    <line x1="150" y1="88" x2="178" y2="66"/>
+    <line x1="150" y1="88" x2="150" y2="52"/>
+    <line x1="150" y1="88" x2="122" y2="66"/>
+    <line x1="150" y1="88" x2="116" y2="96"/>
+    <line x1="150" y1="88" x2="184" y2="96"/>
+    <line x1="810" y1="82" x2="840" y2="60"/>
+    <line x1="810" y1="82" x2="810" y2="46"/>
+    <line x1="810" y1="82" x2="780" y2="60"/>
+    <line x1="810" y1="82" x2="776" y2="90"/>
+    <line x1="810" y1="82" x2="844" y2="90"/>
+  </g>
+  <!-- Horizon hills & floor -->
+  <path d="M0 245 Q240 190 480 240 Q720 185 960 242 L960 320 L0 320 Z" fill="#320c2c"/>
+  <!-- Temple silhouette -->
+  <g fill="#5b1636" stroke="#f5b62b" stroke-width="1.5">
+    <rect x="422" y="198" width="116" height="62" rx="4"/>
+    <rect x="436" y="176" width="88" height="24" rx="4"/>
+    <rect x="452" y="156" width="56" height="22" rx="4"/>
+    <rect x="466" y="138" width="28" height="20" rx="4"/>
+  </g>
+  <!-- Torans -->
+  <path d="M0 18 Q200 72 400 18" fill="none" stroke="#ff9800" stroke-width="4" stroke-dasharray="10 6"/>
+  <path d="M560 18 Q760 72 960 18" fill="none" stroke="#ff9800" stroke-width="4" stroke-dasharray="10 6"/>
+  <!-- Title -->
+  <text x="480" y="110" text-anchor="middle" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="url(#goldText)">DASARA UTSAV QUEST</text>
+  <text x="480" y="140" text-anchor="middle" font-family="Trebuchet MS, sans-serif" font-size="18" letter-spacing="5" fill="#ffe082">THE FESTIVAL ADVENTURE</text>
+  <!-- Glowing diyas along bottom -->
+  <g transform="translate(0, 278)">
+    <ellipse cx="120" cy="10" rx="14" ry="6" fill="#e65100"/>
+    <path d="M120 -8 Q126 2 120 8 Q114 2 120 -8 Z" fill="#ffe082"/>
+    <ellipse cx="300" cy="10" rx="14" ry="6" fill="#e65100"/>
+    <path d="M300 -8 Q306 2 300 8 Q294 2 300 -8 Z" fill="#ffe082"/>
+    <ellipse cx="480" cy="10" rx="16" ry="7" fill="#e65100"/>
+    <path d="M480 -10 Q487 1 480 8 Q473 1 480 -10 Z" fill="#fff59d"/>
+    <ellipse cx="660" cy="10" rx="14" ry="6" fill="#e65100"/>
+    <path d="M660 -8 Q666 2 660 8 Q654 2 660 -8 Z" fill="#ffe082"/>
+    <ellipse cx="840" cy="10" rx="14" ry="6" fill="#e65100"/>
+    <path d="M840 -8 Q846 2 840 8 Q834 2 840 -8 Z" fill="#ffe082"/>
+  </g>
+</svg>

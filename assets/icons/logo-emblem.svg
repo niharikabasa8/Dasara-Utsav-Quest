@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe082" stop-opacity="0.9"/>
+      <stop offset="60%" stop-color="#ff8f00" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#ff6f00" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff3b0"/>
+      <stop offset="50%" stop-color="#f7b733"/>
+      <stop offset="100%" stop-color="#c67c00"/>
+    </linearGradient>
+    <linearGradient id="bow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffdf7e"/>
+      <stop offset="100%" stop-color="#d48806"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="url(#halo)"/>
+  <circle cx="60" cy="60" r="46" fill="#3a0d2e" stroke="url(#gold)" stroke-width="3.5"/>
+  <circle cx="60" cy="60" r="40" fill="none" stroke="#ffab40" stroke-width="1" stroke-dasharray="4 4"/>
+  <!-- Stylized petals -->
+  <g fill="#f9a825" opacity="0.85">
+    <path d="M60 12 L65 24 L55 24 Z"/>
+    <path d="M60 108 L65 96 L55 96 Z"/>
+    <path d="M12 60 L24 55 L24 65 Z"/>
+    <path d="M108 60 L96 55 L96 65 Z"/>
+  </g>
+  <!-- Sacred Victory Bow & Arrow -->
+  <path d="M40 28 C78 36, 78 84, 40 92" fill="none" stroke="url(#bow)" stroke-width="5" stroke-linecap="round"/>
+  <line x1="40" y1="28" x2="40" y2="92" stroke="#fff3c4" stroke-width="1.6"/>
+  <line x1="30" y1="60" x2="88" y2="60" stroke="#ffe082" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="94,60 80,53 84,60 80,67" fill="#fff59d"/>
+  <polygon points="28,60 36,54 34,60 36,66" fill="#ff7043"/>
+  <!-- Glowing diya jewel -->
+  <circle cx="60" cy="60" r="7" fill="#d81b60" stroke="#ffe082" stroke-width="2"/>
+  <circle cx="60" cy="60" r="3" fill="#fff9c4"/>
+</svg>
